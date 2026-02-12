@@ -1,0 +1,1 @@
+const openWeatherAPIKey="7d16f973794eaef83c730d312f259634";
